@@ -1,0 +1,22 @@
+{
+  "name": "defi-swap-router",
+  "version": "1.0.0",
+  "description": "Multi-DEX token swap router for Uniswap V3 and SushiSwap",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.ts --network mainnet",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "typescript": "^5.0.0",
+    "chai": "^4.3.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "ethers": "^6.9.0",
+    "dotenv": "^16.0.0"
+  }
+}
